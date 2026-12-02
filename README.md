@@ -33,12 +33,12 @@
 </picture>
 
 <p>
-  <a href="https://fawadkhan.dev/projects/wordpress-security-incident-response"><img src="assets/project-security.svg" width="390" alt="WordPress Security Incident Response — case study"></a>
-  <a href="https://fawadkhan.dev/projects/art-revo-nextjs-migration"><img src="assets/project-nextjs.svg" width="390" alt="Next.js Migration and Headless CMS — case study"></a>
-  <a href="https://fawadkhan.dev/projects/sahmed-website"><img src="assets/project-bilingual.svg" width="390" alt="Arabic-First Bilingual Website and CMS — case study"></a>
-  <a href="https://fawadkhan.dev/projects/car-inspection-co2-platform"><img src="assets/project-laravel.svg" width="390" alt="Car Inspection and CO2 Platform (Laravel 12) — case study"></a>
-  <a href="https://fawadkhan.dev/projects/true-survivor-woocommerce"><img src="assets/project-woocommerce.svg" width="390" alt="WooCommerce eCommerce Platform — case study"></a>
-  <a href="https://fawadkhan.dev/projects/3folds-wordpress-platform"><img src="assets/project-wordpress.svg" width="390" alt="Custom Dynamic WordPress Platform — case study"></a>
+  <a href="https://fawadkhan.dev/projects/wordpress-security-incident-response"><img src="assets/project-security.svg" width="395" alt="WordPress Security Incident Response — case study"></a>
+  <a href="https://fawadkhan.dev/projects/art-revo-nextjs-migration"><img src="assets/project-nextjs.svg" width="395" alt="Next.js Migration and Headless CMS — case study"></a>
+  <a href="https://fawadkhan.dev/projects/sahmed-website"><img src="assets/project-bilingual.svg" width="395" alt="Arabic-First Bilingual Website and CMS — case study"></a>
+  <a href="https://fawadkhan.dev/projects/car-inspection-co2-platform"><img src="assets/project-laravel.svg" width="395" alt="Car Inspection and CO2 Platform (Laravel 12) — case study"></a>
+  <a href="https://fawadkhan.dev/projects/true-survivor-woocommerce"><img src="assets/project-woocommerce.svg" width="395" alt="WooCommerce eCommerce Platform — case study"></a>
+  <a href="https://fawadkhan.dev/projects/3folds-wordpress-platform"><img src="assets/project-wordpress.svg" width="395" alt="Custom Dynamic WordPress Platform — case study"></a>
 </p>
 
 <sub>Client work lives in private repositories. Public code: <a href="https://github.com/fawadkhan781/autolinepk">AUTOLINE.PK</a>, a PHP &amp; MySQL automotive marketplace (university final-year project). All 9 case studies: <a href="https://fawadkhan.dev/projects">fawadkhan.dev/projects</a></sub>
