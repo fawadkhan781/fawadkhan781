@@ -1,100 +1,76 @@
-<div align="center">
+<a href="https://fawadkhan.dev">
+  <picture>
+    <source media="(max-width: 700px)" srcset="assets/hero-mobile.svg">
+    <img src="assets/hero.svg" width="100%" alt="Fawad Khan — Web Engineer &amp; CMS Specialist. WordPress, WooCommerce, Laravel and Next.js. I build and improve business websites, CMS platforms and web systems, from development to security, performance and integrations.">
+  </picture>
+</a>
 
-# Fawad Khan
-
-### Web Engineer & CMS Specialist
-
-**WordPress · WooCommerce · Laravel · Next.js**
-
-I build, secure and optimise websites and web applications for businesses:<br>
-custom CMS builds, online stores, Laravel apps, and the fixes that keep them fast, safe and easy to manage.
+<p align="center">
+  <a href="https://fawadkhan.dev"><img src="assets/btn-portfolio.svg" height="44" alt="Portfolio: fawadkhan.dev"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/fawad-khan1999/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;
+  <a href="https://fawadkhan.dev/projects"><img src="assets/btn-casestudies.svg" height="44" alt="Case studies"></a>
+</p>
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-fawadkhan.dev-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fawadkhan.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fawad_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fawad-khan1999/)
-[![Case studies](https://img.shields.io/badge/Case_studies-9_projects-1F6FEB?style=for-the-badge)](https://fawadkhan.dev/projects)
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/build-mobile.svg">
+  <img src="assets/build.svg" width="100%" alt="What I build: business websites; custom WordPress (themes, Custom Post Types, ACF, Elementor, Gutenberg); WooCommerce; Laravel and PHP (REST APIs, admin dashboards); Next.js and React; CMS and integrations (Zoho CRM, GoHighLevel, Google Tag Manager).">
+</picture>
 
-`Available for work` · Based in Pakistan · Works remotely
+<br><br>
 
-</div>
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/solve-mobile.svg">
+  <img src="assets/solve.svg" width="100%" alt="What I solve: hacked sites; slow sites; CMS complexity; migrations; WooCommerce issues; integrations.">
+</picture>
 
----
+<br><br>
 
-### What I build
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/work-mobile.svg">
+  <img src="assets/work.svg" width="100%" alt="Selected work">
+</picture>
 
-| Area | What that means |
-|---|---|
-| **Business websites** | Fast, maintainable sites that are easy for the client's team to update |
-| **Custom WordPress** | Custom themes, Custom Post Types, ACF, Elementor and Gutenberg builds |
-| **WooCommerce** | Online stores with custom product structures and staging-to-production workflows |
-| **Laravel & PHP apps** | REST APIs, admin dashboards and business platforms |
-| **Next.js sites** | Modern front ends, headless CMS setups and bilingual websites |
-| **Integrations** | CRM and tracking: Zoho CRM, GoHighLevel, Google Tag Manager |
+<p>
+  <a href="https://fawadkhan.dev/projects/wordpress-security-incident-response"><img src="assets/project-security.svg" width="390" alt="WordPress Security Incident Response — case study"></a>
+  <a href="https://fawadkhan.dev/projects/art-revo-nextjs-migration"><img src="assets/project-nextjs.svg" width="390" alt="Next.js Migration and Headless CMS — case study"></a>
+  <a href="https://fawadkhan.dev/projects/sahmed-website"><img src="assets/project-bilingual.svg" width="390" alt="Arabic-First Bilingual Website and CMS — case study"></a>
+  <a href="https://fawadkhan.dev/projects/car-inspection-co2-platform"><img src="assets/project-laravel.svg" width="390" alt="Car Inspection and CO2 Platform (Laravel 12) — case study"></a>
+  <a href="https://fawadkhan.dev/projects/true-survivor-woocommerce"><img src="assets/project-woocommerce.svg" width="390" alt="WooCommerce eCommerce Platform — case study"></a>
+  <a href="https://fawadkhan.dev/projects/3folds-wordpress-platform"><img src="assets/project-wordpress.svg" width="390" alt="Custom Dynamic WordPress Platform — case study"></a>
+</p>
 
-### What I solve
+<sub>Client work lives in private repositories. Public code: <a href="https://github.com/fawadkhan781/autolinepk">AUTOLINE.PK</a>, a PHP &amp; MySQL automotive marketplace (university final-year project). All 9 case studies: <a href="https://fawadkhan.dev/projects">fawadkhan.dev/projects</a></sub>
 
-- 🔐 **Hacked or reinfected WordPress sites:** malware removal, backdoors, finding the way in, hardening
-- ⚡ **Slow sites:** Core Web Vitals, load speed and technical SEO
-- 🧩 **Hard-to-manage sites:** moving content into a CMS the team can actually use
-- 🚚 **Migrations:** hosting moves, cPanel/WHM, DNS and Cloudflare, platform rebuilds
+<br><br>
 
----
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/stack-mobile.svg">
+  <img src="assets/stack.svg" width="100%" alt="Core stack. Frontend: Next.js, React, TypeScript, JavaScript, Tailwind CSS. CMS and commerce: WordPress, WooCommerce, Elementor, ACF, Gutenberg. Backend: PHP, Laravel, CodeIgniter, REST APIs, MySQL. Hosting: cPanel/WHM, DNS, Cloudflare, migrations, deployment. Engineering: security, performance, technical SEO, accessibility, integrations.">
+</picture>
 
-### Selected projects
+<br><br>
 
-**[WordPress Security Incident Response & Recovery](https://fawadkhan.dev/projects/wordpress-security-incident-response)**<br>
-Investigated and recovered a compromised production WordPress environment across multiple incidents. *WordPress · security · forensics*
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/workflow-mobile.svg">
+  <img src="assets/workflow.svg" width="100%" alt="How I work: 01 Understand the business need, 02 Inspect the existing system, 03 Build with the right tools, 04 Test every change, 05 Validate the real result, 06 Deploy carefully. AI speeds up research, debugging, documentation and development; technical decisions, code review, testing and final validation stay human-controlled.">
+</picture>
 
-**[Next.js Website Migration & Headless CMS](https://fawadkhan.dev/projects/art-revo-nextjs-migration)**<br>
-Migration of the Art Revo website to a Next.js architecture, with services, blogs and artworks managed through a CMS. *Next.js · headless CMS*
+<br><br>
 
-**[Arabic-First Bilingual Website & CMS](https://fawadkhan.dev/projects/sahmed-website)**<br>
-Arabic/English website for a forensic medicine consultancy, with a custom admin panel for content, SEO, media and enquiries. *Next.js · custom CMS*
+<h3 align="center">Let's work together</h3>
+<p align="center">Business website, WordPress or WooCommerce project, Laravel app, or a site that needs fixing?</p>
 
-**[Car Inspection & CO₂ Emission Platform](https://fawadkhan.dev/projects/car-inspection-co2-platform)**<br>
-Vehicle inspection and emission certification platform with a REST API, PDF certificates and QR-code verification. *Laravel 12 · REST API*
-
-**[WooCommerce eCommerce Platform](https://fawadkhan.dev/projects/true-survivor-woocommerce)**<br>
-Custom WooCommerce store with dynamic product structures, ACF-driven content and a staging-to-production workflow. *WooCommerce · ACF*
-
-**[Custom Dynamic WordPress Platform](https://fawadkhan.dev/projects/3folds-wordpress-platform)**<br>
-Custom WordPress content architecture built on Custom Post Types, Meta Boxes and ACF. *WordPress · CPT · ACF*
-
-<sub>Client work lives in private repositories. Public code: <a href="https://github.com/fawadkhan781/autolinepk">AUTOLINE.PK</a>, a PHP & MySQL automotive marketplace (university final-year project). All case studies are at <a href="https://fawadkhan.dev/projects">fawadkhan.dev/projects</a>.</sub>
-
----
-
-### Core stack
-
-| Area | Technologies |
-|---|---|
-| **CMS & e-commerce** | WordPress · WooCommerce · Elementor · ACF · Gutenberg |
-| **Backend** | PHP · Laravel · CodeIgniter · REST APIs · MySQL |
-| **Frontend** | Next.js · React · TypeScript · JavaScript · Tailwind CSS |
-| **Hosting & delivery** | cPanel/WHM · DNS · Cloudflare · migrations & deployment |
-| **Engineering** | Security · performance · technical SEO · accessibility · integrations |
-
-### How I work
-
-**Understand** the business need → **inspect** the existing site or code → **plan** → **build** → **review** every change, including AI-assisted code → **test** → **deploy carefully** and check it live.
-
-<sub><b>On AI:</b> I use AI tools (Claude, ChatGPT, OpenAI Codex, Gemini, Cursor, DeepSeek) for research, debugging, documentation and speed. Technical decisions, code review, testing and final validation stay with me.</sub>
-
----
-
-### Connect
-
-<div align="center">
-
-[Portfolio](https://fawadkhan.dev) ·
-[LinkedIn](https://www.linkedin.com/in/fawad-khan1999/) ·
-[YouTube](https://www.youtube.com/@fawadkhandev) ·
-[Instagram](https://www.instagram.com/fawadkhan.webdev/) ·
-[TikTok](https://www.tiktok.com/@fawadkhan.dev) ·
-[Threads](https://www.threads.com/@fawadkhan6438) ·
-[Facebook](https://www.facebook.com/fawadkhan.dev)
-
-<sub>I share practical web development and website-security tips on these channels.</sub>
-
-</div>
+<p align="center">
+  <a href="https://fawadkhan.dev"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/fawad-khan1999/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
+  <a href="https://github.com/fawadkhan781"><img src="assets/btn-github.svg" height="40" alt="GitHub"></a>&nbsp;
+  <a href="https://www.youtube.com/@fawadkhandev"><img src="assets/btn-youtube.svg" height="40" alt="YouTube"></a>
+</p>
+<p align="center">
+  <a href="https://www.instagram.com/fawadkhan.webdev/"><img src="assets/btn-instagram.svg" height="40" alt="Instagram"></a>&nbsp;
+  <a href="https://www.tiktok.com/@fawadkhan.dev"><img src="assets/btn-tiktok.svg" height="40" alt="TikTok"></a>&nbsp;
+  <a href="https://www.threads.com/@fawadkhan6438"><img src="assets/btn-threads.svg" height="40" alt="Threads"></a>&nbsp;
+  <a href="https://www.facebook.com/fawadkhan.dev"><img src="assets/btn-facebook.svg" height="40" alt="Facebook"></a>
+</p>
