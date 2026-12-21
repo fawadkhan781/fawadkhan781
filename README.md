@@ -41,7 +41,7 @@
   <a href="https://fawadkhan.dev/projects/3folds-wordpress-platform"><img src="assets/project-wordpress.svg" width="395" alt="Custom Dynamic WordPress Platform — case study"></a>
   <a href="https://fawadkhan.dev/projects/praxi-plus-health"><img src="assets/project-funnels.svg" width="395" alt="WordPress and GoHighLevel Funnels — case study"></a>
   <a href="https://fawadkhan.dev/projects/untitled-haus"><img src="assets/project-deploy.svg" width="395" alt="Premium WordPress Deployment — case study"></a>
-  <a href="https://fawadkhan.dev/projects/ahmed-al-ali-law-website"><img src="assets/project-lawfirm.svg" width="395" alt="Ahmed Al Ali Law Firm Website — bilingual Next.js site, in progress — case study"></a>
+  <a href="https://fawadkhan.dev/projects/ahmed-al-ali-law-website"><img src="assets/project-lawfirm.svg" width="395" alt="Ahmed Al Ali Personal Website — bilingual Next.js site with blog, podcast and CMS, in progress — case study"></a>
 </p>
 
 
