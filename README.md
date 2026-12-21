@@ -1,7 +1,7 @@
 <a href="https://fawadkhan.dev">
   <picture>
     <source media="(max-width: 700px)" srcset="assets/hero-mobile.svg">
-    <img src="assets/hero.svg" width="100%" alt="Fawad Khan — Full-Stack Web &amp; AI Engineer. Next.js, React, Laravel, WordPress and AI automation. I build and improve business websites, CMS platforms and web systems, from development to security, performance and integrations.">
+    <img src="assets/hero.svg" width="100%" alt="Fawad Khan — Full-Stack Web &amp; AI Engineer. Next.js, React, Laravel, WordPress and AI automation. I build and fix business websites and web apps, front-end to back-end, plus security, performance, technical SEO and AI automation.">
   </picture>
 </a>
 
@@ -15,7 +15,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="assets/build-mobile.svg">
-  <img src="assets/build.svg" width="100%" alt="What I build: business websites; custom WordPress (themes, Custom Post Types, ACF, Elementor, Gutenberg); WooCommerce; Laravel and PHP (REST APIs, admin dashboards); Next.js and React; CMS and integrations (Zoho CRM, GoHighLevel, Google Tag Manager).">
+  <img src="assets/build.svg" width="100%" alt="What I build: business websites; custom WordPress (themes, Custom Post Types, ACF, Elementor, Gutenberg); WooCommerce; Laravel and PHP (REST APIs, admin dashboards); Next.js and React; AI and automation (AI agents, CRM automation with Zoho and GoHighLevel, tracking).">
 </picture>
 
 <br><br>
@@ -41,7 +41,26 @@
   <a href="https://fawadkhan.dev/projects/3folds-wordpress-platform"><img src="assets/project-wordpress.svg" width="395" alt="Custom Dynamic WordPress Platform — case study"></a>
 </p>
 
-<p align="center"><sub>Client work lives in private repositories. Public code: <a href="https://github.com/fawadkhan781/autolinepk">AUTOLINE.PK</a>, a PHP &amp; MySQL automotive marketplace (university final-year project). All 9 case studies: <a href="https://fawadkhan.dev/projects">fawadkhan.dev/projects</a></sub></p>
+
+
+## Client work
+
+Client code stays private, but here is what I built and fixed. Each project has a full case study.
+
+| Project | Client | What I did | Stack | Case study |
+|---|---|---|---|---|
+| **WordPress Security Incident Response & Recovery** | Art Revo | Investigated and recovered a compromised production WordPress site: backdoor removal, persistence checks, hardening | WordPress, PHP | [Read](https://fawadkhan.dev/projects/wordpress-security-incident-response) |
+| **Next.js Website Migration & Headless CMS** | Art Revo | Moved the agency site to Next.js with CMS-managed services, blogs and artworks | Next.js, React, TypeScript, Tailwind | [Read](https://fawadkhan.dev/projects/art-revo-nextjs-migration) |
+| **Arabic-First Bilingual Website & CMS** | SAHMED | Arabic and English website with a custom admin panel for content | Next.js, CMS | [Read](https://fawadkhan.dev/projects/sahmed-website) |
+| **Car Inspection & CO₂ Emission Platform** | Laravel backend | REST API, dashboard, PDF certificates and QR-code public verification | Laravel 12, PHP | [Read](https://fawadkhan.dev/projects/car-inspection-co2-platform) |
+| **WordPress, GHL Funnels & Website Optimisation** | Praxi Plus Health | Website audit, legal-page rework and two GoHighLevel funnel landing pages | WordPress, GoHighLevel | [Read](https://fawadkhan.dev/projects/praxi-plus-health) |
+| **Premium WordPress Website Deployment** | Untitled Haus | Premium theme customised to brand guidelines, then hosting, deployment and launch | WordPress, Elementor | [Read](https://fawadkhan.dev/projects/untitled-haus) |
+| **WooCommerce eCommerce Platform** | True Survivor | Custom store with dynamic product structures, ACF content and a staging-to-production workflow | WooCommerce, ACF | [Read](https://fawadkhan.dev/projects/true-survivor-woocommerce) |
+| **Custom Dynamic WordPress Platform** | 3Folds | Content architecture on Custom Post Types, Meta Boxes and ACF with corporate branding | WordPress, ACF, CPT | [Read](https://fawadkhan.dev/projects/3folds-wordpress-platform) |
+
+**Public code:** [AUTOLINE.PK](https://github.com/fawadkhan781/autolinepk), a PHP & MySQL automotive marketplace (university final-year project) · [Live Site Fixes #1: Laravel 500 on the live server](https://github.com/fawadkhan781/laravel-500-live-server-fix)
+
+
 
 <br><br>
 
