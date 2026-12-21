@@ -1,7 +1,7 @@
 <a href="https://fawadkhan.dev">
   <picture>
     <source media="(max-width: 700px)" srcset="assets/hero-mobile.svg">
-    <img src="assets/hero.svg" width="100%" alt="Fawad Khan — Web Engineer &amp; CMS Specialist. WordPress, WooCommerce, Laravel and Next.js. I build and improve business websites, CMS platforms and web systems, from development to security, performance and integrations.">
+    <img src="assets/hero.svg" width="100%" alt="Fawad Khan — Full-Stack Web &amp; AI Engineer. Next.js, React, Laravel, WordPress and AI automation. I build and improve business websites, CMS platforms and web systems, from development to security, performance and integrations.">
   </picture>
 </a>
 
