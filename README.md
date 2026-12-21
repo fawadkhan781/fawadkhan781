@@ -29,7 +29,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="assets/work-mobile.svg">
-  <img src="assets/work.svg" width="100%" alt="Selected work">
+  <img src="assets/work.svg" width="100%" alt="Client work: real client projects. Code stays private; each card opens a case study on fawadkhan.dev">
 </picture>
 
 <p align="center">
@@ -39,28 +39,26 @@
   <a href="https://fawadkhan.dev/projects/car-inspection-co2-platform"><img src="assets/project-laravel.svg" width="395" alt="Car Inspection and CO2 Platform (Laravel 12) — case study"></a>
   <a href="https://fawadkhan.dev/projects/true-survivor-woocommerce"><img src="assets/project-woocommerce.svg" width="395" alt="WooCommerce eCommerce Platform — case study"></a>
   <a href="https://fawadkhan.dev/projects/3folds-wordpress-platform"><img src="assets/project-wordpress.svg" width="395" alt="Custom Dynamic WordPress Platform — case study"></a>
+  <a href="https://fawadkhan.dev/projects/praxi-plus-health"><img src="assets/project-funnels.svg" width="395" alt="WordPress and GoHighLevel Funnels — case study"></a>
+  <a href="https://fawadkhan.dev/projects/untitled-haus"><img src="assets/project-deploy.svg" width="395" alt="Premium WordPress Deployment — case study"></a>
+  <a href="https://fawadkhan.dev/projects/ahmed-al-ali-law-website"><img src="assets/project-lawfirm.svg" width="395" alt="Ahmed Al Ali Law Firm Website — bilingual Next.js site, in progress — case study"></a>
 </p>
 
 
 
-## Client work
+<p align="center"><sub>Client code stays private. Each card opens the full case study on <a href="https://fawadkhan.dev/projects">fawadkhan.dev/projects</a></sub></p>
 
-Client code stays private, but here is what I built and fixed. Each project has a full case study.
+<br>
 
-| Project | Client | What I did | Stack | Case study |
-|---|---|---|---|---|
-| **WordPress Security Incident Response & Recovery** | Art Revo | Investigated and recovered a compromised production WordPress site: backdoor removal, persistence checks, hardening | WordPress, PHP | [Read](https://fawadkhan.dev/projects/wordpress-security-incident-response) |
-| **Next.js Website Migration & Headless CMS** | Art Revo | Moved the agency site to Next.js with CMS-managed services, blogs and artworks | Next.js, React, TypeScript, Tailwind | [Read](https://fawadkhan.dev/projects/art-revo-nextjs-migration) |
-| **Arabic-First Bilingual Website & CMS** | SAHMED | Arabic and English website with a custom admin panel for content | Next.js, CMS | [Read](https://fawadkhan.dev/projects/sahmed-website) |
-| **Car Inspection & CO₂ Emission Platform** | Private client | REST API, dashboard, PDF certificates and QR-code public verification | Laravel 12, PHP | [Read](https://fawadkhan.dev/projects/car-inspection-co2-platform) |
-| **WordPress, GHL Funnels & Website Optimisation** | Praxi Plus Health | Website audit, legal-page rework and two GoHighLevel funnel landing pages | WordPress, GoHighLevel | [Read](https://fawadkhan.dev/projects/praxi-plus-health) |
-| **Premium WordPress Website Deployment** | Untitled Haus | Premium theme customised to brand guidelines, then hosting, deployment and launch | WordPress, Elementor | [Read](https://fawadkhan.dev/projects/untitled-haus) |
-| **WooCommerce eCommerce Platform** | True Survivor | Custom store with dynamic product structures, ACF content and a staging-to-production workflow | WooCommerce, ACF | [Read](https://fawadkhan.dev/projects/true-survivor-woocommerce) |
-| **Custom Dynamic WordPress Platform** | 3Folds | Content architecture on Custom Post Types, Meta Boxes and ACF with corporate branding | WordPress, ACF, CPT | [Read](https://fawadkhan.dev/projects/3folds-wordpress-platform) |
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/code-mobile.svg">
+  <img src="assets/code.svg" width="100%" alt="Public code: repositories you can open and run">
+</picture>
 
-**Public code:** [AUTOLINE.PK](https://github.com/fawadkhan781/autolinepk), a PHP & MySQL automotive marketplace (university final-year project) · [Live Site Fixes #1: Laravel 500 on the live server](https://github.com/fawadkhan781/laravel-500-live-server-fix)
-
-
+<p align="center">
+  <a href="https://github.com/fawadkhan781/autolinepk"><img src="assets/code-autoline.svg" width="395" alt="AUTOLINE.PK — PHP and MySQL automotive marketplace, public repository"></a>
+  <a href="https://github.com/fawadkhan781/laravel-500-live-server-fix"><img src="assets/code-laravel500.svg" width="395" alt="Laravel 500 Live Server Fix — demo repository"></a>
+</p>
 
 <br><br>
 
